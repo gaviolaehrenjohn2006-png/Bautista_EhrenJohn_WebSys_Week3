@@ -1,0 +1,88 @@
+/* ---------- GLOBAL STYLES ---------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #1a1a1a;
+}
+
+/* ---------- STRUCTURE (max-width + center) ---------- */
+header, nav, section, footer {
+    max-width: 1000px;
+    margin: 1rem auto;
+    padding: 1.5rem 2rem;
+    background: rgb(255, 255, 255);
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* ---------- NAVIGATION ---------- */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background-color: #0066cc;
+    color: white;
+    border-radius: 8px;
+}
+
+/* ---------- HEADINGS ---------- */
+h1 {
+    color: #003366;
+    margin-bottom: 0;
+}
+
+h2 {
+    color: #003366;
+    border-left: 5px solid #ff9900;
+    padding-left: 1rem;
+}
+
+/* ---------- IMAGES ---------- */
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 1rem 0;
+}
+
+/* ---------- LISTS ---------- */
+ul, ol {
+    padding-left: 1.5rem;
+    line-height: 1.6;
+}
+
+li {
+    margin: 0.5rem 0;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+    background-color: #e9ecef;
+}
+
+/* ---------- LINKS IN GENERAL ---------- */
+a {
+    color: #0066cc;
+}
+
+a:hover {
+    color: #ff9900;
+}
